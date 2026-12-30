@@ -43,7 +43,7 @@
     "@biomejs/biome": "^2.6.11",
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
-    "@yao-pkg/pkg": "^6.26.3",
+    "@yao-pkg/pkg": "^6.27.0",
     "commit-and-tag-version": "^13.6.1",
     "husky": "^9.1.7",
     "jest": "^30.5.2",
