@@ -1,2 +1,2 @@
 # '*.{js,mjs}': 'biome check'
-'*': 'npx @biomejs/biome check'
+'*': 'npx @biomejs/biome check --no-errors-on-unmatched --files-ignore-unknown=true'
